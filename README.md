@@ -1,12 +1,9 @@
-Team and repository tags
-========================
-
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-ceilometer.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
-
-<!-- Change things from this point on -->
-
 Ceilometer
 ==========
+
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-ceilometer.svg)
+
+<!-- Change things from this point on -->
 
 #### Table of Contents
 
